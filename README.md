@@ -1,53 +1,44 @@
 ## Hi, I'm Robert 👋
-### Business Analyst | Data & Process Improvement | Customer Data
+### Business & Data Analyst | Data Quality, KPIs & Workflowsa
 
-👀 I work somewhere between business processes and data. Over the years I’ve helped teams clean up their data, understand how their workflows actually run and build reporting that people can use without needing a manual.  
-My background is operational, so I naturally lean toward solutions that are practical and easy to roll out.  
-I’m in the process of relocating to Spain and looking for roles in Business Analysis, Data/BI, Customer Data and Process Optimization. Brazil is also on my radar, mostly because of family ties and the time I spent living in São Paulo — so it’s a realistic second target market for me.
-
+👀 I spend most of my time working with data, business logic and everyday processes. Over the years, I've helped teams clean up messy data, figure out how workflows actually behave in practice, and build reporting that people use without needing a long manual.  
+Because I have an operational background, I usually prefer practical solutions that work in real life over overly complex setups. I'm based in Mijas, Màlaga, Spain and looking for remote roles around data analysis, reporting, KPIs and business analysis.
 
 
-### 🔍 **What I do:**
-I help teams make sense of their data and connect it to what they do every day.
-Most of my work falls into things like:
 
-- Business Analysis & Requirements
-- Customer Data & Data Quality
-- BI Reporting & KPI Logic
-- Process Mapping & Workflow Improvement
-- UAT & cross‑functional collaboration
+### 🔍 **What I focus on**
+* Data analysis, data quality and checking where numbers or logic do not line up
+* KPI definitions, reporting and turning raw data into clear views
+* Requirements, user stories, process flows and UAT with business and tech teams
+* Working closely with people from different teams so everyone has the same picture
 
-### 🛠 **My Toolkit:**
-- SQL for digging into data
-- Python (Pandas) for cleaning, merging and modelling
-- Tableau / Power BI for dashboards
-- Process Mapping to understand how work really flows
-- Documentation & Requirements Engineering for clarity
+### 🛠 **Tools I use**
+* SQL for querying and checking data
+* Python (pandas) for cleaning, shaping and testing data
+* Power BI and Tableau for reporting and dashboards
+* Excel and Power Query for quick analysis and reconciliation
+* Process mapping (like BPMN) and Jira for day-to-day work
 
 ---
 
-### 📂 Selected Projects
+### 📂 A few projects and prototypes
 
 * **[Customer Segmentation & Loyalty Insights](https://github.com/robertschopf/masteryProject_traveltide)**  
-*Looked into customer behaviour and played around with simple clustering to understand different engagement patterns.
-Used SQL and Python to prep the data and built a small prototype the marketing team could test.*
+*Explored customer behavior with basic clustering, prepared the data in SQL and Python, and built a small prototype for marketing to test.*
 
-* **[Operational Dashboard for Management](https://github.com/robertschopf/unicorn_project)**  
-*Built a Power BI/Tableau dashboard that pulls KPIs from several systems.
-The idea was to give leadership a clearer view of segments, trends and bottlenecks.*
+* **[Management KPI Dashboard](https://github.com/robertschopf/unicorn_project)**  
+*Pulled metrics from multiple sources into a dashboard to make trends, segments and bottlenecks easier to spot.*
 
-* **[Process Automation Prototype](https://github.com/robertschopf/supervised-machine-learning-project)**  
-*Worked on a small classification model to support a manual workflow step.
-Tried a few approaches (including Random Forest) and documented the results so the operations team could evaluate the potential.*
+* **[Workflow Classification Prototype](https://github.com/robertschopf/supervised-machine-learning-project)**  
+*Tested a simple classification model (including a random forest approach) on a manual step and wrote up the results so operations could see if it was worth pursuing.*
 
 ---
 
 ### 🧩 How I work
-I try to keep things simple: understand the problem, look at the data, talk to the people involved and build something that fits into their daily routine.
-Good solutions don’t have to be complicated. They just need to be useful.
+I like keeping things straightforward: understand what people actually need, check the data first, talk to the folks doing the work, and build something useful. If a tool or report is too complicated, people stop using it..
 
-### 🔗 Let’s connect
-If you’re working on Business Analysis, Data or Process topics, feel free to reach out on [LinkedIn.](http://www.linkedin.com/in/robertschopf)
+### 🔗 Get in touch
+If you want to talk about data, analytics, reporting or business analysis, feel free to message me on [LinkedIn.](http://www.linkedin.com/in/robertschopf).
 
 <!---
 robertschopf/robertschopf is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
