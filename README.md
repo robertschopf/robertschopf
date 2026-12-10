@@ -38,7 +38,7 @@ Because I have an operational background, I usually prefer practical solutions t
 I like keeping things straightforward: understand what people actually need, check the data first, talk to the folks doing the work, and build something useful. If a tool or report is too complicated, people stop using it..
 
 ### 🔗 Get in touch
-If you want to talk about data, analytics, reporting or business analysis, feel free to message me on [LinkedIn.](http://www.linkedin.com/in/robertschopf).
+If you want to talk about data, analytics, reporting or business analysis, feel free to message me on [LinkedIn.](http://www.linkedin.com/in/robertschopf)
 
 <!---
 robertschopf/robertschopf is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
